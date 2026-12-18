@@ -1,7 +1,13 @@
-node_modules
+node_modules/
+dist/
+.vscode/
 
-priv-*
-files
-guilds_config
-guilds_modules
-app.js
+.tsbuildinfo
+
+guild_configs/
+namespaces_data/*
+!namespaces_data/_default_config/
+
+private*
+
+playground/.env
